@@ -3,31 +3,33 @@ import './App.css';
 
 function App() {
 
-  const oferta = () => {
-    alert("Nuestra institución ofrece una excelente formación académica.");
+  const clases = () => {
+    alert("📚 Aquí puedes consultar tus clases y materias.");
   };
 
-  const horarios = () => {
-    alert("Nuestros horarios son de lunes a viernes.");
+  const actividades = () => {
+    alert("🎯 Aquí puedes organizar tus actividades personales.");
   };
 
-  const contacto = () => {
-    alert("Puedes comunicarte con nuestra institución para más información.");
+  const recordatorios = () => {
+    alert("⏰ ¡No olvides cumplir con tus tareas y responsabilidades!");
   };
 
   return (
     <div className="contenedor">
-      <h1>Mi Institución Educativa</h1>
+      <h1>📅 Mi agenda</h1>
 
-      <p>¡Bienvenidos a nuestra institución educativa!</p>
+      <h2>Mi nombre: Tu nombre</h2>
 
-      <h3>Conoce más sobre nosotros:</h3>
+      <p>¡Bienvenido a mi agenda personal!</p>
 
-      <button onClick={oferta}>Oferta académica</button>
+      <h3>Selecciona una opción:</h3>
 
-      <button onClick={horarios}>Horarios</button>
+      <button onClick={clases}>📚 Clases</button>
 
-      <button onClick={contacto}>Contacto</button>
+      <button onClick={actividades}>🎯 Actividades</button>
+
+      <button onClick={recordatorios}>⏰ Recordatorios</button>
     </div>
   );
 }
