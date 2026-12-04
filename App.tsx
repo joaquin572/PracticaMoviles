@@ -1,16 +1,35 @@
-import { View, Text, Button, Alert } from 'react-native';
+import React from 'react';
+import './App.css';
 
-export default function App() {
+function App() {
+
+  const oferta = () => {
+    alert("Nuestra institución ofrece una excelente formación académica.");
+  };
+
+  const horarios = () => {
+    alert("Nuestros horarios son de lunes a viernes.");
+  };
+
+  const contacto = () => {
+    alert("Puedes comunicarte con nuestra institución para más información.");
+  };
+
   return (
-    <View>
-      <Text>EDUAPP</Text>
-      <Text>Menú principal</Text>
-      <Button title="Mis cursos"
-        onPress={() => Alert.alert('Cursos', 'Aquí estarán tus cursos')} />
-      <Button title="Tareas"
-        onPress={() => Alert.alert('Tareas', 'Aquí estarán tus tareas')} />
-      <Button title="Perfil"
-        onPress={() => Alert.alert('Perfil', 'Aquí estará tu perfil')} />
-    </View>
+    <div className="contenedor">
+      <h1>Mi Institución Educativa</h1>
+
+      <p>¡Bienvenidos a nuestra institución educativa!</p>
+
+      <h3>Conoce más sobre nosotros:</h3>
+
+      <button onClick={oferta}>Oferta académica</button>
+
+      <button onClick={horarios}>Horarios</button>
+
+      <button onClick={contacto}>Contacto</button>
+    </div>
   );
 }
+
+export default App;
